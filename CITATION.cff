@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article below."
+title: "TreeCarbon: A Python plugin for determining urban trees carbon storage using LiDAR data"
+authors:
+  - family-names: "Doğan"
+    given-names: "Nuray Baş"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Doğan"
+      given-names: "Nuray Baş"
+  title: "Determining urban trees carbon storage using LiDAR data: a case study in Istanbul with a new Python plugin: trees carbon storage with a new Python plugin"
+  journal: "Open Geosciences"
+  volume: 18
+  issue: 1
+  year: 2026
+  https://www.degruyterbrill.com/document/doi/10.1515/geo-2025-0932/html
